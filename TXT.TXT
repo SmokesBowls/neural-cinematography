@@ -1,0 +1,196 @@
+burdens@pop-os:~$ cd ~/Desktop/workspace8/ocrllm
+python3 full_transition_demo.py
+Traceback (most recent call last):
+  File "/home/burdens/Desktop/workspace8/ocrllm/full_transition_demo.py", line 9, in <module>
+    from text_canvas import TextImageMaker
+  File "/home/burdens/Desktop/workspace8/ocrllm/text_canvas.py", line 6, in <module>
+    from PIL import Image, ImageDraw, ImageFont
+ModuleNotFoundError: No module named 'PIL'
+burdens@pop-os:~/Desktop/workspace8/ocrllm$ pip install PIL
+Defaulting to user installation because normal site-packages is not writeable
+ERROR: Could not find a version that satisfies the requirement PIL (from versions: none)
+ERROR: No matching distribution found for PIL
+burdens@pop-os:~/Desktop/workspace8/ocrllm$ sudo apt install python3-pil
+[sudo] password for burdens: 
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following additional packages will be installed:
+  libimagequant0 libraqm0 mailcap mime-support python3-olefile
+Suggested packages:
+  python-pil-doc
+The following NEW packages will be installed:
+  libimagequant0 libraqm0 mailcap mime-support python3-olefile python3-pil
+0 upgraded, 6 newly installed, 0 to remove and 0 not upgraded.
+Need to get 527 kB of archives.
+After this operation, 2,074 kB of additional disk space will be used.
+Do you want to continue? [Y/n] Y
+Get:1 http://apt.pop-os.org/ubuntu jammy/main amd64 mailcap all 3.70+nmu1ubuntu1 [23.8 kB]
+Get:2 http://apt.pop-os.org/ubuntu jammy/main amd64 mime-support all 3.66 [3,696 B]
+Get:3 http://apt.pop-os.org/ubuntu jammy/main amd64 libimagequant0 amd64 2.17.0-1 [34.6 kB]
+Get:4 http://apt.pop-os.org/ubuntu jammy/main amd64 libraqm0 amd64 0.7.0-4ubuntu1 [11.7 kB]
+Get:5 http://apt.pop-os.org/ubuntu jammy/main amd64 python3-olefile all 0.46-3 [33.8 kB]
+Get:6 http://apt.pop-os.org/ubuntu jammy-security/main amd64 python3-pil amd64 9.0.1-1ubuntu0.3 [419 kB]
+Fetched 527 kB in 1s (765 kB/s)      
+Selecting previously unselected package mailcap.
+(Reading database ... 261239 files and directories currently installed.)
+Preparing to unpack .../mailcap_3.70+nmu1ubuntu1_all.deb ...
+Unpacking mailcap (3.70+nmu1ubuntu1) ...
+Setting up mailcap (3.70+nmu1ubuntu1) ...
+Selecting previously unselected package mime-support.
+(Reading database ... 261261 files and directories currently installed.)
+Preparing to unpack .../mime-support_3.66_all.deb ...
+Unpacking mime-support (3.66) ...
+Setting up mime-support (3.66) ...
+Selecting previously unselected package libimagequant0:amd64.
+(Reading database ... 261264 files and directories currently installed.)
+Preparing to unpack .../libimagequant0_2.17.0-1_amd64.deb ...
+Unpacking libimagequant0:amd64 (2.17.0-1) ...
+Selecting previously unselected package libraqm0:amd64.
+Preparing to unpack .../libraqm0_0.7.0-4ubuntu1_amd64.deb ...
+Unpacking libraqm0:amd64 (0.7.0-4ubuntu1) ...
+Selecting previously unselected package python3-olefile.
+Preparing to unpack .../python3-olefile_0.46-3_all.deb ...
+Unpacking python3-olefile (0.46-3) ...
+Selecting previously unselected package python3-pil:amd64.
+Preparing to unpack .../python3-pil_9.0.1-1ubuntu0.3_amd64.deb ...
+Unpacking python3-pil:amd64 (9.0.1-1ubuntu0.3) ...
+Setting up python3-olefile (0.46-3) ...
+Setting up libraqm0:amd64 (0.7.0-4ubuntu1) ...
+Setting up libimagequant0:amd64 (2.17.0-1) ...
+Setting up python3-pil:amd64 (9.0.1-1ubuntu0.3) ...
+Processing triggers for man-db (2.10.2-1) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.11) ...
+burdens@pop-os:~/Desktop/workspace8/ocrllm$ python3 full_transition_demo.py
+======================================================================
+FULL TRANSITION DEMONSTRATION
+======================================================================
+
+Goal: Fill canvas completely and show image-only mode activation
+
+
+Message  1: [USER] Tell me about the solar system....
+Canvas: [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 5.3%
+
+Message  2: [ASSI] The solar system consists of the Sun and ever...
+Canvas: [█████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 26.1%
+
+Message  3: [USER] What's the largest planet?...
+Canvas: [███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 30.8%
+
+Message  4: [ASSI] Jupiter is the largest planet in our solar sy...
+Canvas: [█████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░] 50.3%
+
+Message  5: [USER] Tell me about Mars....
+Canvas: [███████████████████████████░░░░░░░░░░░░░░░░░░░░░░░] 54.6%
+
+Message  6: [ASSI] Mars is the fourth planet from the Sun, known...
+Canvas: [██████████████████████████████████████░░░░░░░░░░░░] 76.1%
+
+Message  7: [USER] Does Mars have water?...
+Canvas: [████████████████████████████████████████░░░░░░░░░░] 80.9%
+
+Message  8: [ASSI] Yes! Mars has water ice at its polar caps and...
+Canvas: [██████████████████████████████████████████████████] 100.0%
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+🎨 CANVAS FULL - TRANSITION TO IMAGE-ONLY MODE ACTIVATED! 🎨
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Traceback (most recent call last):
+  File "/home/burdens/Desktop/workspace8/ocrllm/full_transition_demo.py", line 142, in <module>
+    maker, log = show_full_transition()
+  File "/home/burdens/Desktop/workspace8/ocrllm/full_transition_demo.py", line 71, in show_full_transition
+    maker.save_canvas(filename)
+  File "/home/burdens/Desktop/workspace8/ocrllm/text_canvas.py", line 222, in save_canvas
+    self.canvas.save(filepath)
+  File "/home/burdens/Desktop/workspace8/ocrllm/text_canvas.py", line 118, in save
+    self.canvas.save(filepath)
+  File "/usr/lib/python3/dist-packages/PIL/Image.py", line 2209, in save
+    fp = builtins.open(filename, "w+b")
+FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/full_transition.png'
+burdens@pop-os:~/Desktop/workspace8/ocrllm$ # Quick fix - edit the file to save to current directory instead
+sed -i 's|/home/claude/|./|g' full_transition_demo.py
+burdens@pop-os:~/Desktop/workspace8/ocrllm$ python3 full_transition_demo.py
+======================================================================
+FULL TRANSITION DEMONSTRATION
+======================================================================
+
+Goal: Fill canvas completely and show image-only mode activation
+
+
+Message  1: [USER] Tell me about the solar system....
+Canvas: [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 5.3%
+
+Message  2: [ASSI] The solar system consists of the Sun and ever...
+Canvas: [█████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 26.1%
+
+Message  3: [USER] What's the largest planet?...
+Canvas: [███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 30.8%
+
+Message  4: [ASSI] Jupiter is the largest planet in our solar sy...
+Canvas: [█████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░] 50.3%
+
+Message  5: [USER] Tell me about Mars....
+Canvas: [███████████████████████████░░░░░░░░░░░░░░░░░░░░░░░] 54.6%
+
+Message  6: [ASSI] Mars is the fourth planet from the Sun, known...
+Canvas: [██████████████████████████████████████░░░░░░░░░░░░] 76.1%
+
+Message  7: [USER] Does Mars have water?...
+Canvas: [████████████████████████████████████████░░░░░░░░░░] 80.9%
+
+Message  8: [ASSI] Yes! Mars has water ice at its polar caps and...
+Canvas: [██████████████████████████████████████████████████] 100.0%
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+🎨 CANVAS FULL - TRANSITION TO IMAGE-ONLY MODE ACTIVATED! 🎨
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+✅ Transition canvas saved: ./full_transition.png
+
+──────────────────────────────────────────────────────────────────────
+SYSTEM STATE AFTER TRANSITION:
+──────────────────────────────────────────────────────────────────────
+Messages on canvas: 8
+Last message that fit: Message 8
+Canvas utilization: 100.0%
+
+Context available to LM:
+  ❌ Text history: NOT AVAILABLE
+  ✓  Image: AVAILABLE (must use vision/OCR)
+
+──────────────────────────────────────────────────────────────────────
+SIMULATING NEXT USER MESSAGE:
+──────────────────────────────────────────────────────────────────────
+User: 'Summarize our conversation so far.'
+
+LM Must:
+  1. Receive the image (not text)
+  2. Use vision to read: [USER] and [ASSISTANT] messages
+  3. Parse all visible conversation from the image
+  4. Generate summary based ONLY on readable image content
+
+LM Cannot:
+  ❌ Access original text strings
+  ❌ Reference conversation_history array
+  ❌ Use any text-based context window
+
+──────────────────────────────────────────────────────────────────────
+
+✅ Annotated transition image: annotated_transition.png
+
+======================================================================
+STATISTICS
+======================================================================
+Total messages processed: 8
+Messages that fit on canvas: 8
+Final canvas utilization: 100.0%
+Transition occurred at message: 8
+Total words rendered: ~91
+
+🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨
+DEMONSTRATION COMPLETE!
+🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨🎨
+
+burdens@pop-os:~/Desktop/workspace8/ocrllm$ 
+
